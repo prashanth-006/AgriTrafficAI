@@ -1,0 +1,112 @@
+[
+  {
+    "state": "Andhra Pradesh",
+    "district": "YSR Kadapa",
+    "market": "Kadapa (Cuddapah)",
+    "commodity": "Banana (Grand Naine)",
+    "min_price": "1400",
+    "max_price": "2200",
+    "modal_price": "1800",
+    "arrival_date": "2024-05-14",
+    "risk_level": "High"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "YSR Kadapa",
+    "market": "Kadapa (Cuddapah)",
+    "commodity": "Tomato",
+    "min_price": "800",
+    "max_price": "1500",
+    "modal_price": "1100",
+    "arrival_date": "2024-05-14",
+    "risk_level": "Low"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "YSR Kadapa",
+    "market": "Proddatur",
+    "commodity": "Cotton",
+    "min_price": "6500",
+    "max_price": "7100",
+    "modal_price": "6850",
+    "arrival_date": "2024-05-14",
+    "risk_level": "Moderate"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "YSR Kadapa",
+    "market": "Pulivendula",
+    "commodity": "Sweet Orange (Mosambi)",
+    "min_price": "3500",
+    "max_price": "4500",
+    "modal_price": "4000",
+    "arrival_date": "2024-05-14",
+    "risk_level": "Low"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "YSR Kadapa",
+    "market": "Pulivendula",
+    "commodity": "Banana (Karpura)",
+    "min_price": "1200",
+    "max_price": "1800",
+    "modal_price": "1500",
+    "arrival_date": "2024-05-14",
+    "risk_level": "High"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "YSR Kadapa",
+    "market": "Jammalamadugu",
+    "commodity": "Bengal Gram",
+    "min_price": "5200",
+    "max_price": "5800",
+    "modal_price": "5600",
+    "arrival_date": "2024-05-14",
+    "risk_level": "Moderate"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "YSR Kadapa",
+    "market": "Rayachoti",
+    "commodity": "Tomato",
+    "min_price": "750",
+    "max_price": "1300",
+    "modal_price": "950",
+    "arrival_date": "2024-05-14",
+    "risk_level": "Low"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "YSR Kadapa",
+    "market": "Mydukur",
+    "commodity": "Onion",
+    "min_price": "1500",
+    "max_price": "2400",
+    "modal_price": "1900",
+    "arrival_date": "2024-05-14",
+    "risk_level": "Moderate"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "YSR Kadapa",
+    "market": "Badvel",
+    "commodity": "Chilli Red",
+    "min_price": "12000",
+    "max_price": "18000",
+    "modal_price": "15500",
+    "arrival_date": "2024-05-14",
+    "risk_level": "Moderate"
+  },
+  {
+    "state": "Andhra Pradesh",
+    "district": "YSR Kadapa",
+    "market": "Railway Kodur",
+    "commodity": "Papaya",
+    "min_price": "1100",
+    "max_price": "1600",
+    "modal_price": "1350",
+    "arrival_date": "2024-05-14",
+    "risk_level": "Low"
+  }
+]
